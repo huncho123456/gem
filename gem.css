@@ -1,0 +1,233 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero .feature img {
+  width: 80px;           
+  height: 50px;          
+  object-fit: cover;      
+  display: flex;
+  margin: 0 auto 0.75rem;
+}
+
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+h4 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+p {
+  color: #555;
+}
+ul {
+  list-style: none;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+ul li {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+ul li span {
+  font-weight: bold;
+  color: #e85d2b;
+}
+
+/* Sections */
+.section {
+  padding: 4rem 10%;
+}
+.section img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  background: #fff;
+}
+.hero-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem 0;
+}
+.hero .features {
+  flex: 1;
+}
+.hero .feature {
+  margin: 1.5rem 0;
+}
+.hero .feature img {
+  width: 30px;
+  vertical-align: middle;
+  margin-bottom: 0.5rem;
+}
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.cta-btn {
+  background: #e85d2b;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  margin-top: 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cta-btn:hover {
+  background: #cf431b;
+}
+.guarantee {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Nutrition */
+/* Nutrition Section */
+.nutrition {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  padding: 4rem 10%;
+  flex-wrap: wrap;
+}
+
+.nutrition .text {
+  flex: 1;
+}
+
+.nutrition .text h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.nutrition .text p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.nutrition .text h4 {
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.key-points {
+  list-style: none;
+  margin-bottom: 2rem;
+  border-top: 1px solid #eee;
+}
+
+.key-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.key-points .percent {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e85d2b;
+  min-width: 60px;
+}
+
+.key-points p {
+  flex: 1;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.nutrition .cta-btn {
+  display: block;
+  width: 100%;
+  background: #e85d2b;
+  color: #fff;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nutrition .cta-btn:hover {
+  background: #cf431b;
+}
+
+.nutrition .image {
+  flex: 1;
+  text-align: center;
+}
+
+.nutrition .image img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* Gastro */
+.gastro {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.gastro .image {
+  flex: 1;
+}
+.gastro .text {
+  flex: 1;
+}
+
+/* Prebiotics */
+.prebiotics {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.prebiotics .text {
+  flex: 1;
+}
+.prebiotics .image {
+  flex: 1;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-wrapper,
+  .nutrition,
+  .gastro,
+  .prebiotics {
+    flex-direction: column;
+    text-align: center;
+  }
+}
